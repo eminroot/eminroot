@@ -60,6 +60,7 @@ I compete a lot, on my own and in teams, and I win often: international finals, 
 - Teknofest 2026, Zero Waste (GEKAP): **5th place** with GÜS-DEDEKTİV
 - Teknofest, Technology in Fighting Addiction: **Most Promising award** with ScreenLess, finalist in 2026 and 2027
 - Teknofest 2026, Financial Technologies: finalist with two projects, SIGNA and Muhai
+- AI in HealthCare Hackaton 2nd place
 - Startup World Cup, Georgia: **top ten** with BestByte
 - CulTech Hackathon 2026: **3rd place**
 - İnsanyönümlü Şəhərlər (Sustainable Cities) Hackathon: **3rd place**
